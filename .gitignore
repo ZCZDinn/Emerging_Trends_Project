@@ -1,0 +1,19 @@
+# Generated notebook outputs (created when the notebook is run)
+heart_attack_testing_data.csv
+heart_attack_sample_data.csv
+heart_attack_prediction_executed.ipynb
+confusion_matrix.png
+confusion_matrix_test.png
+pca_explained_variance.png
+feature_importance.png
+correlation_heatmap.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
